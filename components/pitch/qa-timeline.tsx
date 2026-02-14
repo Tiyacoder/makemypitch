@@ -90,7 +90,6 @@ export function QaTimeline() {
         </div>
       </div>
 
-      {/* Chat Timeline */}
       <div className="flex flex-col gap-4 max-h-[600px] overflow-y-auto pr-1">
         {mockConversation.slice(0, visibleMessages).map((msg, i) => (
           <div
@@ -99,7 +98,6 @@ export function QaTimeline() {
               msg.role === "founder" ? "flex-row-reverse" : ""
             }`}
           >
-            {/* Avatar */}
             <div
               className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-lg ${
                 msg.role === "founder"
@@ -110,7 +108,6 @@ export function QaTimeline() {
               <msg.icon className={`h-4 w-4 ${msg.color}`} />
             </div>
 
-            {/* Bubble */}
             <div
               className={`max-w-[80%] rounded-2xl px-4 py-3 ${
                 msg.role === "founder"
@@ -126,7 +123,6 @@ export function QaTimeline() {
           </div>
         ))}
 
-        {/* AI Thinking Indicator */}
         {isThinking && visibleMessages < mockConversation.length && (
           <div className="flex items-center gap-3 animate-fade-in">
             <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-secondary">
@@ -140,7 +136,6 @@ export function QaTimeline() {
         )}
       </div>
 
-      {/* Mock Input */}
       <div className="mt-6 flex items-center gap-3">
         <input
           type="text"

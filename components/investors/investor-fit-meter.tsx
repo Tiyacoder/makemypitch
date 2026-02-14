@@ -66,7 +66,6 @@ export function InvestorFitMeter({ investors }: InvestorFitMeterProps) {
         ))}
       </div>
 
-      {/* Overall Score */}
       <div className="mt-6 flex items-center justify-between rounded-xl bg-gradient-to-br from-violet-950/30 to-purple-950/20 border border-violet-500/10 p-4">
         <span className="text-sm font-medium text-foreground">Overall Compatibility</span>
         <span className="font-display text-2xl font-bold bg-gradient-to-r from-violet-400 to-fuchsia-400 bg-clip-text text-transparent">

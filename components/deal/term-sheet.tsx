@@ -59,9 +59,7 @@ export function TermSheet({ investment, equity }: TermSheetProps) {
         </button>
       </div>
 
-      {/* Term Sheet Document */}
       <div className="rounded-xl border border-border bg-gradient-to-br from-secondary/40 to-secondary/20 p-6">
-        {/* Header */}
         <div className="mb-6 border-b border-border/50 pb-6">
           <div className="flex items-center justify-between">
             <div>
@@ -75,7 +73,6 @@ export function TermSheet({ investment, equity }: TermSheetProps) {
           </div>
         </div>
 
-        {/* Parties */}
         <div className="mb-6 grid gap-4 sm:grid-cols-2">
           <div className="rounded-lg bg-gradient-to-br from-violet-950/20 to-purple-950/10 border border-violet-500/8 p-3">
             <p className="text-[10px] font-semibold uppercase tracking-wider text-muted-foreground mb-1">Investor</p>
@@ -89,7 +86,6 @@ export function TermSheet({ investment, equity }: TermSheetProps) {
           </div>
         </div>
 
-        {/* Terms Grid */}
         <div className="flex flex-col gap-0 rounded-xl border border-border/50 overflow-hidden">
           {terms.map((term, i) => (
             <div
@@ -104,7 +100,6 @@ export function TermSheet({ investment, equity }: TermSheetProps) {
           ))}
         </div>
 
-        {/* Key Conditions */}
         <div className="mt-6">
           <p className="mb-3 text-[10px] font-semibold uppercase tracking-wider text-muted-foreground">Key Conditions</p>
           <div className="flex flex-col gap-2">
@@ -122,7 +117,6 @@ export function TermSheet({ investment, equity }: TermSheetProps) {
           </div>
         </div>
 
-        {/* Signature Lines */}
         <div className="mt-8 grid gap-6 border-t border-border/50 pt-6 sm:grid-cols-2">
           <div>
             <div className="mb-2 h-px w-full bg-border" />

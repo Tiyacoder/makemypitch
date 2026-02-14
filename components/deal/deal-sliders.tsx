@@ -20,7 +20,6 @@ export function DealSliders({ investment, equity, onInvestmentChange, onEquityCh
     <div className="glass rounded-2xl p-6 animate-fade-in-up">
       <h2 className="mb-6 font-display text-lg font-semibold text-foreground">Deal Terms</h2>
 
-      {/* Investment Amount */}
       <div className="mb-8">
         <div className="mb-3 flex items-center justify-between">
           <div className="flex items-center gap-2">
@@ -48,7 +47,6 @@ export function DealSliders({ investment, equity, onInvestmentChange, onEquityCh
         </div>
       </div>
 
-      {/* Equity Percentage */}
       <div>
         <div className="mb-3 flex items-center justify-between">
           <div className="flex items-center gap-2">
@@ -76,7 +74,6 @@ export function DealSliders({ investment, equity, onInvestmentChange, onEquityCh
         </div>
       </div>
 
-      {/* Implied Valuation */}
       <div className="mt-6 rounded-xl bg-gradient-to-br from-violet-950/30 to-purple-950/20 border border-violet-500/10 p-4">
         <div className="flex items-center justify-between">
           <span className="text-sm text-muted-foreground">Implied Valuation</span>

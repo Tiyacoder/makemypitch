@@ -25,7 +25,6 @@ export default function DealPage() {
         </div>
 
         <div className="grid gap-8 lg:grid-cols-5">
-          {/* Left: Sliders + Acceptance */}
           <div className="flex flex-col gap-8 lg:col-span-2">
             <DealSliders
               investment={investment}
@@ -36,7 +35,6 @@ export default function DealPage() {
             <AcceptanceMeter investment={investment} equity={equity} />
           </div>
 
-          {/* Right: Term Sheet */}
           <div className="lg:col-span-3">
             <TermSheet investment={investment} equity={equity} />
           </div>

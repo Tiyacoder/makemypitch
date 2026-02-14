@@ -67,9 +67,7 @@ export default function LandingPage() {
     <div className="min-h-screen bg-background grid-bg ambient-glow">
       <Navigation />
 
-      {/* Hero Section */}
       <section className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden px-6 pt-20">
-        {/* Ambient blobs */}
         <div className="pointer-events-none absolute inset-0 overflow-hidden">
           <div className="absolute left-1/2 top-1/4 h-[500px] w-[500px] -translate-x-1/2 rounded-full bg-gradient-to-br from-violet-600/8 to-fuchsia-600/4 blur-[140px]" />
           <div className="absolute bottom-1/3 right-1/4 h-80 w-80 rounded-full bg-gradient-to-br from-purple-600/6 to-indigo-600/3 blur-[120px]" />
@@ -109,7 +107,6 @@ export default function LandingPage() {
           </div>
         </div>
 
-        {/* 3D Embed Placeholder */}
         <div className="relative z-10 mx-auto mt-20 w-full max-w-4xl animate-fade-in-up" style={{ animationDelay: "0.4s" }}>
           <div className="glass purple-border rounded-2xl p-1">
             <div className="flex h-64 items-center justify-center rounded-xl bg-gradient-to-br from-violet-950/30 to-purple-950/20 md:h-80">
@@ -125,7 +122,6 @@ export default function LandingPage() {
         </div>
       </section>
 
-      {/* AI Investor Cards */}
       <section className="relative py-32 px-6">
         <div className="mx-auto max-w-6xl">
           <div className="mb-16 text-center">
@@ -153,7 +149,6 @@ export default function LandingPage() {
         </div>
       </section>
 
-      {/* Features Section */}
       <section className="relative py-32 px-6">
         <div className="mx-auto max-w-6xl">
           <div className="mb-16 text-center">
@@ -181,7 +176,6 @@ export default function LandingPage() {
         </div>
       </section>
 
-      {/* Footer */}
       <footer className="relative z-10 border-t border-border/50 px-6 py-8">
         <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 sm:flex-row">
           <div className="flex items-center gap-2">

@@ -30,7 +30,6 @@ export function Navigation() {
           </span>
         </Link>
 
-        {/* Desktop nav */}
         <div className="hidden items-center gap-1 md:flex">
           {navLinks.map((link) => (
             <Link
@@ -48,7 +47,6 @@ export function Navigation() {
           ))}
         </div>
 
-        {/* Mobile toggle */}
         <button
           onClick={() => setMobileOpen(!mobileOpen)}
           className="flex h-9 w-9 items-center justify-center rounded-lg text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground md:hidden"
@@ -58,7 +56,6 @@ export function Navigation() {
         </button>
       </nav>
 
-      {/* Mobile nav */}
       {mobileOpen && (
         <div className="border-t border-border/50 px-6 py-4 md:hidden">
           <div className="flex flex-col gap-1">

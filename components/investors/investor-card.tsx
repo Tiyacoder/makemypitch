@@ -30,7 +30,6 @@ export function InvestorCard({ investor, isSelected, onSelect, delay }: Investor
       style={{ animationDelay: `${delay}s` }}
       onClick={onSelect}
     >
-      {/* Header */}
       <div className="mb-4 flex items-center gap-3">
         <div
           className="flex h-11 w-11 items-center justify-center rounded-xl border"
@@ -47,10 +46,8 @@ export function InvestorCard({ investor, isSelected, onSelect, delay }: Investor
         </div>
       </div>
 
-      {/* Description */}
       <p className="mb-4 text-xs leading-relaxed text-muted-foreground">{investor.description}</p>
 
-      {/* Interest Tags */}
       <div className="mb-4 flex flex-wrap gap-1.5">
         {investor.interests.map((interest) => (
           <span
@@ -67,7 +64,6 @@ export function InvestorCard({ investor, isSelected, onSelect, delay }: Investor
         ))}
       </div>
 
-      {/* Expanded Content */}
       {isSelected && (
         <div className="animate-fade-in">
           <div className="mb-4 rounded-xl bg-gradient-to-br from-violet-950/30 to-purple-950/20 border border-violet-500/10 p-3">
@@ -75,7 +71,6 @@ export function InvestorCard({ investor, isSelected, onSelect, delay }: Investor
             <p className="text-xs leading-relaxed text-foreground/80">{investor.verdict}</p>
           </div>
 
-          {/* Action Buttons */}
           <div className="flex gap-2">
             <button className="flex flex-1 items-center justify-center gap-1.5 rounded-lg gradient-primary-subtle px-3 py-2 text-[11px] font-medium text-violet-300 transition-all hover:brightness-125">
               <MessageCircle className="h-3 w-3" />
@@ -93,7 +88,6 @@ export function InvestorCard({ investor, isSelected, onSelect, delay }: Investor
         </div>
       )}
 
-      {/* Fit Score Badge */}
       {!isSelected && (
         <div className="flex items-center justify-between">
           <span className="text-[10px] font-medium text-muted-foreground">Investor Fit</span>

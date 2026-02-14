@@ -50,11 +50,9 @@ export function AcceptanceMeter({ investment, equity }: AcceptanceMeterProps) {
         </div>
       </div>
 
-      {/* Gauge Visualization */}
       <div className="flex flex-col items-center">
         <div className="relative h-32 w-64">
           <svg viewBox="0 0 200 110" className="w-full h-full">
-            {/* Background arc */}
             <path
               d="M 20 100 A 80 80 0 0 1 180 100"
               fill="none"
@@ -62,7 +60,6 @@ export function AcceptanceMeter({ investment, equity }: AcceptanceMeterProps) {
               strokeWidth="12"
               strokeLinecap="round"
             />
-            {/* Gradient arc */}
             <defs>
               <linearGradient id="gauge-gradient" x1="0%" y1="0%" x2="100%" y2="0%">
                 <stop offset="0%" stopColor="hsl(263, 70%, 58%)" />
@@ -81,7 +78,6 @@ export function AcceptanceMeter({ investment, equity }: AcceptanceMeterProps) {
                 filter: "drop-shadow(0 0 8px hsla(263, 70%, 58%, 0.35))",
               }}
             />
-            {/* Needle */}
             <line
               x1="100"
               y1="100"
@@ -93,7 +89,6 @@ export function AcceptanceMeter({ investment, equity }: AcceptanceMeterProps) {
               className="transition-all duration-700 ease-out origin-bottom"
               transform={`rotate(${angle} 100 100)`}
             />
-            {/* Center dot */}
             <circle cx="100" cy="100" r="5" fill="hsl(263, 70%, 58%)" />
           </svg>
         </div>

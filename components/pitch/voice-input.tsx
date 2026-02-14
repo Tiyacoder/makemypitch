@@ -20,7 +20,6 @@ export function VoiceInput() {
         </div>
       </div>
 
-      {/* Mic Button with Waveform */}
       <div className="flex flex-col items-center gap-6">
         <button
           onClick={() => setIsRecording(!isRecording)}
@@ -31,7 +30,6 @@ export function VoiceInput() {
           }`}
           aria-label={isRecording ? "Stop recording" : "Start recording"}
         >
-          {/* Pulse rings when recording */}
           {isRecording && (
             <>
               <span className="absolute inset-0 animate-ping rounded-full bg-violet-500/10" />
@@ -46,7 +44,6 @@ export function VoiceInput() {
           )}
         </button>
 
-        {/* Animated Waveform */}
         <div className="flex h-10 items-end gap-1">
           {Array.from({ length: 24 }).map((_, i) => (
             <div
@@ -67,7 +64,6 @@ export function VoiceInput() {
           ))}
         </div>
 
-        {/* Status */}
         <div className="flex items-center gap-2">
           <span
             className={`h-2 w-2 rounded-full ${
